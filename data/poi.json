@@ -2176,12 +2176,12 @@
     "slug": "turkiye",
     "centroid_lat": 39.245472,
     "centroid_lon": 35.487361,
-    "poi_lat": 38.5,
-    "poi_lon": 34.5,
-    "description": "Central Anatolia plateau",
+    "poi_lat": 39.245472,
+    "poi_lon": 35.487361,
+    "description": "Geographic center of Türkiye — Eşrefpaşa, Yozgat Province (Central Anatolia)",
     "continent": "Asia/Europe",
     "area_km2": 783562,
-    "google_maps": "https://www.google.com/maps?q=38.5,34.5"
+    "google_maps": "https://www.google.com/maps?q=39.245472,35.487361"
   },
   {
     "name": "Uganda",
