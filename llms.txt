@@ -1,0 +1,7 @@
+# Pole of Inaccessibility
+
+Farthest inland points from any ocean coast for 196 countries.
+
+URL: https://middleofcountries.github.io/pole-of-inaccessibility/
+Data source: https://middleofcountries.github.io
+Most remote: China Xinjiang ~2600km, Russia Siberia ~1500km, USA South Dakota ~1650km
